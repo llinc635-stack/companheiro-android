@@ -1,0 +1,16 @@
+COMO GERAR O APK PELO CELULAR (USANDO GITHUB ACTIONS)
+
+1. Extraia este ZIP.
+2. Crie um repositório no GitHub e envie todos os arquivos da pasta companheiro para ele.
+   O arquivo .github/workflows/android.yml precisa ficar dentro da raiz do repositório.
+3. No GitHub, abra a aba Actions.
+4. Se aparecer uma confirmação para permitir workflows, aceite.
+5. Abra "Build Android APK" e toque em "Run workflow" (ou aguarde o build automático após enviar os arquivos).
+6. Quando terminar com sucesso, abra a execução e baixe o artefato "companheiro-debug-apk".
+7. Extraia o artefato baixado. O arquivo APK estará dentro dele.
+8. No Android, abra o APK e permita a instalação desta fonte, se o sistema solicitar.
+
+OBSERVAÇÕES
+- Este ambiente não tem Android SDK nem Gradle instalados, então não foi possível compilar e testar o APK aqui.
+- O workflow compila uma versão debug; não é uma versão assinada para publicação na Play Store.
+- A IA offline ainda precisa de um modelo .task compatível, que deve ser selecionado dentro do aplicativo.
